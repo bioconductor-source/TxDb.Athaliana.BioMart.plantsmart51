@@ -1,0 +1,8 @@
+{
+  "filename": "TxDb.Athaliana.BioMart.plantsmart51_0.99.0.tar.gz",
+  "maintainer": "Axel Thieffry <axel.thieffry@gmail.com>",
+  "package": "TxDb.Athaliana.BioMart.plantsmart51",
+  "source_ver": "src/contrib/TxDb.Athaliana.BioMart.plantsmart51_0.99.0.tar.gz",
+  "url": "https://bioconductor.org/packages/devel/data/annotation/src/contrib/TxDb.Athaliana.BioMart.plantsmart51_0.99.0.tar.gz",
+  "version": "0.99.0"
+}
